@@ -1,4 +1,4 @@
-[![안민성 | Software Engineer · AI-Driven Development & Automation](./assets/profile.png)](https://lupusportfolio.com/)
+# 안민성 · Software Engineer
 
 ### 복잡한 업무를, 하나의 명령으로.
 

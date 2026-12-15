@@ -1,7 +1,6 @@
 Profile assets
 
-Profile banner: typeset using Pretendard, with the cursor from the author's
-portfolio. The logos identify their respective products and owners.
+The logos identify their respective products and owners.
 
 Devicon 2.18.0 - https://github.com/devicons/devicon
 Technology and GitHub logos, except those noted below.
