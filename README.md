@@ -92,7 +92,7 @@ PHP 5.x 기반의 광고 운영 도구를 CodeIgniter 4로 개편했습니다. �
 
 가까운 뷰티 매장의 시술 가격과 전문가별 작업 사진을 비교해 예약하는 서비스를 기획했습니다. 고객 앱은 Figma로 설계하고, **Java 21·Spring Boot API와 Next.js 파트너 포털, 운영자 웹**을 직접 개발했습니다.
 
-[고객 앱 프로토타입](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=3-486&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A486) · [방문 확인 시나리오](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=1095-918387&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=45%3A7791) · [내부 관리자 시안](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=575-803661&scaling=scale-down&content-scaling=fixed&page-id=173%3A46947&starting-point-node-id=575%3A803661) · [구현 화면과 설계](https://lupusportfolio.com/#touchup)
+[Figma 설계](https://www.figma.com/design/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1) · [고객 앱 체험](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=3-486&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A486) · [내부 관리자 시안](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=575-803661&scaling=scale-down&content-scaling=fixed&page-id=173%3A46947&starting-point-node-id=575%3A803661) · [구현 화면](https://lupusportfolio.com/#touchup)
 
 - 사업자등록증에서 CLOVA OCR로 정보를 읽고 중복 등록을 확인합니다. 인식이 어려운 항목은 파트너가 직접 수정할 수 있습니다.
 - 한 계정으로 여러 매장을 운영할 수 있도록 계정과 매장을 분리하고, 매장별로 전문가의 시술 가격과 근무시간을 관리합니다.
