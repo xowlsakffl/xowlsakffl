@@ -88,13 +88,16 @@ PHP 5.x 기반의 광고 운영 도구를 CodeIgniter 4로 개편했습니다. �
 
 ## Personal Projects
 
-### K-뷰티 플랫폼 | 지역 기반 뷰티 서비스
+### [터치업 · Touchup](https://lupusportfolio.com/#touchup) | 지역 기반 뷰티 플랫폼
 
-지역별 업체와 시술 가격, 전문가의 작업 사진을 비교하고 이벤트 신청과 예약까지 이어지는 서비스를 기획했습니다. 먼저 신뢰할 수 있는 업체 정보를 확보하기 위해 **Java·Spring Boot 기반 API와 Next.js 운영자 웹, 파트너 포털**을 구축했습니다.
+가까운 뷰티 매장의 시술 가격과 전문가별 작업 사진을 비교해 예약하는 서비스를 기획했습니다. 고객 앱은 Figma로 설계하고, **Java 21·Spring Boot API와 Next.js 파트너 포털, 운영자 웹**을 직접 개발했습니다.
 
-- 한 계정으로 여러 매장을 관리할 수 있도록 계정과 업체를 분리하고, 요청마다 해당 매장의 관리 권한을 확인합니다.
-- 운영자가 업체와 전문가 정보를 검수하고 이벤트·공지·FAQ를 관리할 수 있도록 구현했습니다.
-- 이벤트 승인 여부와 실제 게시 상태를 분리하고, 변경 전후 값과 작업자를 기록합니다.
+[고객 앱 프로토타입](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=3-486&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A486) · [방문 확인 시나리오](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=1095-918387&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=45%3A7791) · [내부 관리자 시안](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=575-803661&scaling=scale-down&content-scaling=fixed&page-id=173%3A46947&starting-point-node-id=575%3A803661) · [구현 화면과 설계](https://lupusportfolio.com/#touchup)
+
+- 사업자등록증에서 CLOVA OCR로 정보를 읽고 중복 등록을 확인합니다. 인식이 어려운 항목은 파트너가 직접 수정할 수 있습니다.
+- 한 계정으로 여러 매장을 운영할 수 있도록 계정과 매장을 분리하고, 매장별로 전문가의 시술 가격과 근무시간을 관리합니다.
+- 운영자가 이벤트의 검수 결과와 실제 게시 여부를 구분하고, 노출되지 않는 이유까지 확인할 수 있게 했습니다.
+- Fabric.js로 썸네일 편집기를 만들어 완성 이미지뿐 아니라 사진과 글자의 배치도 저장합니다. 가격이 바뀌면 기존 디자인을 열어 필요한 부분만 수정할 수 있습니다.
 
 <a href="https://github.com/xowlsakffl/platform_backend"><img src="./assets/links/backend.png" alt="백엔드 GitHub" height="32"></a> <a href="https://github.com/xowlsakffl/platform_frontend"><img src="./assets/links/frontend.png" alt="프론트엔드 GitHub" height="32"></a>
 
