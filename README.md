@@ -1,10 +1,10 @@
 # 안민성 · AI Full-Stack Developer
 
-### 복잡한 업무를, 하나의 명령으로.
+### 서비스 기획부터 개발, 배포와 운영까지
 
-약 5년간 의료·뷰티 플랫폼, 통합 광고 관리 시스템과 이커머스를 개발해 온 **AI 풀스택 개발자 안민성**입니다. 서비스 기획과 데이터 설계부터 웹·API 개발, 인프라 구축과 운영까지 맡아 왔습니다.
+광고 관리 시스템과 이커머스, 의료 플랫폼을 개발해 온 **AI 풀스택 개발자 안민성**입니다. 통합 광고 관리 시스템 제니스를 개편해 **광고 운영 수작업을 약 40% 줄였습니다.** 뷰랩스에서는 의료 플랫폼 리뉴얼을 기획하고 앱 API와 웹 개발, AWS 인프라 구축과 배포 자동화까지 주도했습니다.
 
-고객이 서비스를 이용하는 과정과 운영자가 일하는 방식을 함께 살펴봅니다. 뷰티 예약 플랫폼 **터치업**을 직접 기획했고, 뷰랩스에서는 의료 플랫폼 리뉴얼을 주도했습니다. 케어랩스에서는 여러 광고 매체를 통합 관리하는 **제니스**를 개발해 광고 운영 수작업을 약 40% 줄였습니다.
+뷰티 예약 서비스 **터치업**을 직접 기획하고 Java·Spring Boot와 Next.js로 서비스 API와 운영 웹을 구축했습니다. 서비스에는 AI 문서 인식을 연동하고, 개발 과정에서는 Codex와 Claude를 활용합니다.
 
 [포트폴리오](https://lupusportfolio.com/) · [프로젝트 상세](https://lupusportfolio.com/#projects) · [이메일](mailto:ms1114@kakao.com)
 
@@ -33,7 +33,7 @@
     </tr>
     <tr>
       <td><strong>인프라·운영</strong></td>
-      <td>메씨인터내셔날에서 온프레미스 Linux 서버와 AWS를 함께 운영했습니다. 뷰랩스에서는 AWS 인프라와 모니터링 환경을 구축하고 테스트와 배포를 자동화했습니다.</td>
+      <td>메씨인터내셔날에서는 사내 Linux 서버와 AWS를 함께 운영했습니다. 뷰랩스에서는 AWS 개발 환경과 모니터링을 구축하고 검증과 배포를 자동화했습니다.</td>
     </tr>
   </tbody>
 </table>
@@ -59,29 +59,29 @@
 고객이 원하는 시술과 전문가를 찾고, 매장은 고객 유치부터 상담·예약과 재방문까지 관리하는 **뷰티 예약 플랫폼을 직접 기획했습니다.** 고객 앱, 파트너 포털, 내부 관리자를 하나의 서비스로 설계하고 백엔드와 운영 웹을 개발했습니다.
 
 - **서비스 설계**: 고객이 매장과 전문가를 비교하고 상담·예약하는 과정에 맞춰 매장의 일정·고객 관리와 운영자의 검수·고객 지원 절차를 Figma로 설계했습니다.
-- **백엔드**: Java 21과 Spring Boot로 사용자 유형별 API를 분리했습니다. 한 계정으로 여러 매장을 운영할 수 있도록 매장별 권한과 전문가·시술·가격 관리 체계를 구축했습니다.
+- **백엔드**: Java 21과 Spring Boot로 고객·매장·운영자용 API를 구현했습니다. Spring Security로 접근 권한을 관리하고, 여러 매장을 운영하는 사업자가 매장별로 전문가와 시술·가격을 관리할 수 있게 했습니다.
 - **파트너·관리자 웹**: Next.js로 매장 입점부터 정보 관리, 프로모션 제작과 검수까지 연결했습니다. CLOVA OCR로 입점 서류 입력을 자동화하고 매장에서 홍보 이미지를 직접 편집할 수 있게 했습니다.
 
 [Figma 설계](https://www.figma.com/design/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1) · [고객 앱 프로토타입](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=3-486&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A486) · [내부 관리자 프로토타입](https://www.figma.com/proto/SkIjH0FUPgrFqL7MtSk8hW/Touchup---%EA%B3%A0%EA%B0%9D-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=575-803661&scaling=scale-down&content-scaling=fixed&page-id=173%3A46947&starting-point-node-id=575%3A803661)
 
 <a href="https://github.com/xowlsakffl/platform_backend"><img src="./assets/links/backend.png" alt="백엔드 GitHub" height="32"></a> <a href="https://github.com/xowlsakffl/platform_frontend"><img src="./assets/links/frontend.png" alt="프론트엔드 GitHub" height="32"></a>
 
-### [뷰랩](https://lupusportfolio.com/#viewlab) | 성형·시술 플랫폼 리뉴얼
+### [뷰랩](https://lupusportfolio.com/#viewlab) | 의료 플랫폼 리뉴얼과 인프라 구축
 
 병의원 탐색과 상담, 고객 관리, 광고 운영과 정산을 연결하는 **의료 플랫폼 리뉴얼을 주도했습니다.** 기존 앱과 서버를 분석해 요구사항과 운영 정책을 다시 정리하고, 서비스 기획부터 시스템 설계, 개발과 배포 환경 구축까지 맡았습니다.
 
-- **모바일 앱 API 전체**: Laravel로 회원·인증, 홈·검색·지도, 병의원과 시술 정보, 상담·견적, 후기·커뮤니티, 실시간 채팅과 알림 등 앱 전반의 API를 설계·개발했습니다.
-- **병의원 관리자**: 병의원과 의료진 정보, 시술 홍보와 광고, 상담 고객과 견적, 성과 분석과 충전금 관리를 하나의 웹에 통합했습니다.
-- **내부 관리자**: 입점과 콘텐츠 검수, 회원·신고 관리, 광고 편성과 정산, 통계와 운영 설정을 구축했습니다. 직원별 권한을 서버에서 검증하고, 운영자가 앱 재배포 없이 콘텐츠를 관리할 수 있게 했습니다.
+- **백엔드와 웹**: Laravel 12로 모바일 앱 API 전체를 포함해 **사용자·병의원·직원용 API 600여 개**를 구축했습니다. Next.js로 사용자 웹과 병의원·직원용 관리자 웹을 각각 개발했습니다.
+- **플랫폼 운영**: 병의원의 고객 관리와 광고 집행, 직원의 검수와 정산을 연결했습니다. 운영자는 앱 재배포 없이 콘텐츠와 노출 정책을 바꿀 수 있습니다.
+- **권한과 데이터**: 서버에서 직원별 권한과 병의원 소속을 검증합니다. 반복 조회를 줄이고 비동기 작업을 분리했으며 거래와 처리 이력이 일치하도록 동시 요청을 제어했습니다.
 - **인프라와 배포**: AWS와 Docker로 개발 환경을 구성하고 모니터링 도구를 구축했습니다. GitHub 협업 규칙을 정하고 GitHub Actions로 웹과 API의 테스트부터 배포 후 검증까지 자동화했습니다.
 
 <a href="https://github.com/xowlsakffl/beaulab_backend"><img src="./assets/links/backend.png" alt="백엔드 GitHub" height="32"></a> <a href="https://github.com/xowlsakffl/beaulab_frontend"><img src="./assets/links/frontend.png" alt="프론트엔드 GitHub" height="32"></a>
 
 ### [제니스](https://lupusportfolio.com/#zenith) | 통합 광고 관리 시스템
 
-여러 광고 매체의 캠페인과 성과를 한 화면에서 관리하는 시스템입니다. 광고주와 운영 담당자의 요구사항을 바탕으로 기존 PHP 5.x 프로그램을 PHP 8과 CodeIgniter 4로 개편하고 배포와 운영까지 맡았습니다.
+기존 PHP 5 기반 광고 관리 시스템을 PHP 8과 CodeIgniter 4로 전면 개편했습니다. 광고주와 운영 담당자의 요구사항 분석부터 캠페인 관리, 성과 분석, 고객 신청과 제휴사 전송까지 개발하고 운영했습니다.
 
-- **광고 관리**: 매체별 API를 연동해 광고주별 계정과 캠페인을 관리하고 광고비와 실제 신청 실적을 통합 리포트에서 비교할 수 있게 했습니다.
+- **광고 관리**: 4개 광고 매체의 데이터를 연동해 캠페인별 광고비와 실제 신청 실적을 비교할 수 있게 했습니다. 네이버는 계정과 리포트 조회에 연동했습니다.
 - **고객 신청 관리**: 이벤트별 랜딩 페이지와 신청 폼을 구성하고, 신청 접수와 중복 검증부터 제휴사 전송과 실패 건 재처리까지 구현했습니다.
 - **운영 자동화**: 실적 집계와 성과 조건에 따른 예산 조정, 캠페인 시작·중지를 자동화해 **반복 수작업을 약 40% 줄였습니다.**
 
@@ -89,13 +89,13 @@
 
 ### [이벤츠팩](https://lupusportfolio.com/#eventspack) | 행사 웹사이트 빌더
 
-행사 담당자가 화면 조각과 기능을 조합해 웹사이트를 직접 제작하는 서비스입니다. 행사마다 기존 사이트를 복사하던 방식을 바꾸기 위해 레이아웃과 기능을 재사용할 수 있도록 설계했습니다. Laravel로 행사별 설정을 관리하는 백오피스, 사용자 사이트에 구성을 전달하는 API와 공통 인증을 개발했습니다.
+행사마다 사이트를 복사하고 코드를 수정하던 방식을 웹 빌더로 전환했습니다. 운영자가 기존 레이아웃과 기능을 재사용해 행사 사이트를 직접 구성할 수 있습니다. Laravel로 행사별 설정을 관리하는 백오피스, 사용자 사이트에 구성을 전달하는 API와 공통 인증을 개발했습니다.
 
 <a href="https://github.com/xowlsakffl/php_laravel_EventPack_admin"><img src="./assets/links/admin.png" alt="관리자 GitHub" height="32"></a> <a href="https://github.com/xowlsakffl/php_laravel_EventsPack_dev1"><img src="./assets/links/user-api.png" alt="사용자 API GitHub" height="32"></a>
 
 ### [백락온](https://lupusportfolio.com/#baekrakon) | 건강식품 쇼핑몰
 
-일반 판매, 정기배송과 제휴 판매를 함께 지원하는 쇼핑몰입니다. 상품 탐색부터 주문·결제, 배송과 고객 문의까지 구매 과정 전반을 설계하고 마이페이지와 관리자 웹을 개발했습니다. 판매 방식에 따라 주문 절차를 나누고 결제와 알림 이력을 주문별로 통합했습니다.
+일반 판매, 정기배송, 제휴 판매를 함께 운영하는 건강식품 쇼핑몰입니다. 상품 탐색부터 주문·결제와 배송, 고객 응대까지 전체 구매 과정을 설계하고 고객용 쇼핑몰과 관리자 웹을 개발했습니다. 판매 방식에 따라 주문 절차를 나누고 결제와 알림 이력을 주문별로 통합했습니다.
 
 <a href="https://github.com/xowlsakffl/php_laravel_100rakon"><img src="./assets/links/shop.png" alt="쇼핑몰 GitHub" height="32"></a>
 
