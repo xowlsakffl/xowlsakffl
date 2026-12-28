@@ -8,27 +8,6 @@
 
 [포트폴리오](https://lupusportfolio.com/) · [프로젝트 상세](https://lupusportfolio.com/#projects) · [이메일](mailto:ms1114@kakao.com)
 
-## AI 디지털 배지
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://www.credly.com/badges/bcf20342-3844-4ddd-8a9d-75057372475f/public_url"><img src="./assets/badges/aws-agentic-ai.png" alt="AWS Agentic AI Demonstrated" width="102"></a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://www.credential.net/ebd239e4-9a26-4a59-99ee-ffdd82546e53"><img src="./assets/badges/openai-ai-foundations.png" alt="OpenAI Academy AI Foundations" width="92"></a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://www.credly.com/badges/5277276c-1100-461d-8da3-0a6aedf9e073/public_url"><img src="./assets/badges/ibm-ai-fundamentals.png" alt="IBM SkillsBuild Artificial Intelligence Fundamentals" width="82"></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><strong>AWS</strong><br><a href="https://www.credly.com/badges/bcf20342-3844-4ddd-8a9d-75057372475f/public_url">Agentic AI Demonstrated</a></td>
-    <td align="center" valign="top"><strong>OpenAI Academy</strong><br><a href="https://www.credential.net/ebd239e4-9a26-4a59-99ee-ffdd82546e53">AI Foundations</a></td>
-    <td align="center" valign="top"><strong>IBM SkillsBuild</strong><br><a href="https://www.credly.com/badges/5277276c-1100-461d-8da3-0a6aedf9e073/public_url">Artificial Intelligence Fundamentals</a></td>
-  </tr>
-</table>
-
 ## 핵심 역량
 
 <table>
@@ -72,6 +51,8 @@
 
 **Database & Infrastructure**<br>
 <img src="./assets/stack/mysql.png" alt="MySQL" height="30"> <img src="./assets/stack/redis.png" alt="Redis" height="30"> <img src="./assets/stack/amazonwebservices.png" alt="AWS" height="30"> <img src="./assets/stack/docker.png" alt="Docker" height="30"> <img src="./assets/stack/githubactions.png" alt="GitHub Actions" height="30">
+
+<a href="https://www.credly.com/badges/bcf20342-3844-4ddd-8a9d-75057372475f/public_url"><img src="./assets/badges/aws-agentic-ai.png" alt="AWS Agentic AI Demonstrated" title="AWS Agentic AI Demonstrated" width="42" align="middle"></a> &nbsp; <a href="https://www.credential.net/ebd239e4-9a26-4a59-99ee-ffdd82546e53"><img src="./assets/badges/openai-ai-foundations.png" alt="OpenAI Academy AI Foundations" title="OpenAI Academy AI Foundations" width="38" align="middle"></a> &nbsp; <a href="https://www.credly.com/badges/5277276c-1100-461d-8da3-0a6aedf9e073/public_url"><img src="./assets/badges/ibm-ai-fundamentals.png" alt="IBM SkillsBuild Artificial Intelligence Fundamentals" title="IBM SkillsBuild Artificial Intelligence Fundamentals" width="34" align="middle"></a>
 
 ## 주요 프로젝트
 
